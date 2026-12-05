@@ -1,0 +1,29 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[oc]
+.ipynb_checkpoints/
+.venv/
+
+# Tool caches (ruff, mypy, pytest)
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node (web)
+node_modules/
+.next/
+
+# Local experiments (Jupyter notebooks, scratch code)
+/notebooks/
+/playground/
+.claude/
